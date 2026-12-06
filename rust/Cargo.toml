@@ -19,7 +19,7 @@ yubikey = { version = "0.8", features = ["untested"] }
 # Cryptography
 x509-cert = { version = "0.2", features = ["pem"] }
 der = { version = "0.7", features = ["alloc"] }
-rsa = "0.9"
+rsa = "0.10"
 p256 = "0.13"
 p384 = "0.13"
 sha2 = "0.10"
